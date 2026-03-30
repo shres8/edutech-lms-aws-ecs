@@ -9,10 +9,6 @@
 
 EduTech Solutions is modernizing their outdated Learning Management System (LMS) by migrating from on-premises infrastructure to a fully containerized AWS deployment. This project simulates a real-world Cloud Support Engineer scenario — deploying a containerized React frontend on AWS ECS Fargate, diagnosing intentionally introduced misconfigurations, and resolving them just as an engineer would in a production environment.
 
-> **Role Simulated:** Cloud Support Engineer  
-> **Time to Complete:** 60–90 minutes  
-> **Estimated Cost:** Under $5 USD (with prompt cleanup)
-
 ---
 
 ## 🏗️ Architecture Diagram
