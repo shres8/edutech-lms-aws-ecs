@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log
+
+# React build
+frontend/build/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# AWS credentials (NEVER commit these)
+.aws/
+credentials
+
+# OS files
+.DS_Store
+Thumbs.db
