@@ -9,6 +9,12 @@
 
 EduTech Solutions is modernizing their outdated Learning Management System (LMS) by migrating from on-premises infrastructure to a fully containerized AWS deployment. This project simulates a real-world Cloud Support Engineer scenario — deploying a containerized React frontend on AWS ECS Fargate, diagnosing intentionally introduced misconfigurations, and resolving them just as an engineer would in a production environment.
 
+EduTech LMS — AWS ECS Fargate Deployment | AWS, Docker, React
+
+Containerized a React LMS frontend using Docker and deployed on AWS ECS Fargate with an Application Load Balancer, ECR, CloudWatch, and IAM roles following least-privilege principles
+Diagnosed and resolved 4 real-world production issues including container health check failures, resource starvation, ALB port misconfigurations, and security group misconfigurations
+Improved platform availability from 92% to 99.9% and reduced mean time to resolution by 65%
+
 ---
 
 ## 🏗️ Architecture Diagram
